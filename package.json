@@ -1,0 +1,13 @@
+{
+  "name": "regalia-by-malaika",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static site with Vercel Serverless API for contact form",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "echo 'Static site'"
+  },
+  "dependencies": {
+    "mongodb": "^5.9.0"
+  }
+}
